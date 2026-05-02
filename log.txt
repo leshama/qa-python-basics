@@ -1,0 +1,4 @@
+ERROR timeout
+OK
+ERROR connection refused
+ERROR timeout
